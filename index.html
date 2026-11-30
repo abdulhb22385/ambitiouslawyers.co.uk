@@ -41,7 +41,7 @@
     .site-header { position: sticky; top: 0; z-index: 10; background: #faf8f4f5; border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
     .nav { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; flex-shrink: 0; }
-    .brand-mark { width: 42px; height: 42px; display: grid; place-items: center; background: var(--red); color: white; border-radius: 3px; }
+    .brand-mark { width: 42px; height: 42px; display: block; flex: none; }
     .brand-name { display: block; font-family: var(--serif); font-size: 1.16rem; font-weight: 600; line-height: 1.25; }
     .brand-est { display: block; margin-top: 5px; font-size: .59rem; letter-spacing: .2em; color: var(--muted); text-transform: uppercase; }
     .nav-links { display: flex; align-items: center; gap: 27px; }
@@ -146,7 +146,7 @@
     }
     @media (max-width: 380px) {
       .brand-name { font-size: .86rem; }
-      .brand-mark { width: 30px; height: 32px; }
+      .brand-mark { width: 30px; height: 30px; }
       .nav .button-small { padding: 8px 9px; font-size: .66rem; gap: 5px; }
       .nav .sr-arrow { display: none; }
       .hero-actions { flex-direction: column; }
@@ -165,14 +165,7 @@
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Ambitious Lawyers home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="23" height="23" viewBox="0 0 24 24" fill="none">
-            <rect x="2" y="19" width="20" height="3" rx="1" fill="white" opacity=".9"/>
-            <rect x="7" y="14" width="10" height="6" rx="1" fill="white" opacity=".65"/>
-            <rect x="2" y="8" width="14" height="6" rx="1.5" fill="white" transform="rotate(-35 2 8)"/>
-            <rect x="10" y="2" width="6" height="5.5" rx="1" fill="white" transform="rotate(-35 10 2)"/>
-          </svg>
-        </span>
+        <img class="brand-mark" src="ambitious-lawyers-gavel.svg" width="42" height="42" alt="">
         <span><span class="brand-name">Ambitious Lawyers</span><span class="brand-est">Est. 2023</span></span>
       </a>
       <div class="nav-links">

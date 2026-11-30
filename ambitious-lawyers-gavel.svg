@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>Ambitious Lawyers gavel</title>
+  <rect width="100" height="100" rx="7" fill="#aa3a3b"/>
+  <g transform="translate(13.5 16.5) scale(.387) translate(-282 -125)" fill="#eddecf">
+    <g transform="rotate(-30)">
+      <rect x="220" y="299.7" width="45" height="20.5" rx="5.5"/>
+      <rect x="218.7" y="323.1" width="47.3" height="47.4" rx="3.5"/>
+      <rect x="220" y="373.3" width="45.1" height="20.4" rx="5"/>
+      <rect x="203.6" y="332.1" width="11.9" height="29.8" rx="1.5"/>
+      <rect x="158.2" y="335.45" width="42.3" height="23.1" rx=".7"/>
+      <rect x="146.4" y="335.9" width="8.2" height="23" rx="1.6"/>
+      <path d="M142.8 336.3h-1.05a10.7 10.7 0 0 0 0 21.4h1.05z"/>
+    </g>
+    <path d="M385.6 238.5h60.9a9.1 9.1 0 0 1 9.1 9.1v7.1h-79.1v-7.1a9.1 9.1 0 0 1 9.1-9.1z"/>
+    <path d="M373.5 258.5h85a9.8 9.8 0 0 1 9.8 9.8v6.5H363.7v-6.5a9.8 9.8 0 0 1 9.8-9.8z"/>
+    <rect x="295.5" y="277.7" width="172.8" height="20.4" rx="1"/>
+  </g>
+</svg>
