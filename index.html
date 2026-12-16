@@ -7,6 +7,9 @@
   <meta name="theme-color" content="#b23b34">
   <title>Ambitious Lawyers — Monthly Newsletter</title>
   <link rel="canonical" href="https://ambitiouslawyers.co.uk/">
+  <link rel="icon" type="image/png" sizes="192x192" href="/ambitious-lawyers-icon.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/ambitious-lawyers-gavel.svg">
+  <link rel="apple-touch-icon" href="/ambitious-lawyers-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
@@ -25,7 +28,7 @@
       --sans: 'DM Sans', Arial, sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 108px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 142px; }
     body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.65; -webkit-font-smoothing: antialiased; }
     body.modal-open { overflow: hidden; }
     h1, h2, h3, p { margin: 0; }
@@ -39,11 +42,9 @@
     .skip-link:focus { top: 12px; }
     .topbar { padding: 9px 20px; background: var(--red); color: white; text-align: center; font-size: .7rem; font-weight: 500; letter-spacing: .13em; text-transform: uppercase; }
     .site-header { position: sticky; top: 0; z-index: 10; background: #faf8f4f5; border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
-    .nav { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; flex-shrink: 0; }
-    .brand-mark { width: 42px; height: 42px; display: block; flex: none; }
-    .brand-name { display: block; font-family: var(--serif); font-size: 1.16rem; font-weight: 600; line-height: 1.25; }
-    .brand-est { display: block; margin-top: 5px; font-size: .59rem; letter-spacing: .2em; color: var(--muted); text-transform: uppercase; }
+    .nav { padding-block: 10px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: block; width: 200px; }
+    .brand-logo { display: block; width: 100%; height: auto; border-radius: 3px; }
     .nav-links { display: flex; align-items: center; gap: 27px; }
     .nav-link { font-size: .8rem; text-decoration: none; color: var(--body); }
     .nav-link:hover { color: var(--red); }
@@ -115,14 +116,12 @@
       .focus-item { padding: 23px; }
     }
     @media (max-width: 700px) {
-      html { scroll-padding-top: 88px; }
+      html { scroll-padding-top: 114px; }
       .wrap { width: calc(100% - 36px); }
       .topbar { font-size: .58rem; letter-spacing: .1em; }
-      .nav { min-height: 72px; gap: 12px; }
-      .brand { gap: 9px; }
-      .brand-mark { width: 34px; height: 34px; }
-      .brand-name { font-size: .96rem; }
-      .brand-est { font-size: .52rem; margin-top: 4px; }
+      .nav { padding-block: 8px; gap: 12px; }
+      .brand { width: 156px; }
+      .nav-links { flex-shrink: 0; }
       .nav-link { display: none; }
       .button-small { font-size: .7rem; min-height: 40px; padding: 10px 12px; }
       .hero { padding: 49px 0 38px; }
@@ -145,8 +144,6 @@
       .footer-links { gap: 14px; }
     }
     @media (max-width: 380px) {
-      .brand-name { font-size: .86rem; }
-      .brand-mark { width: 30px; height: 30px; }
       .nav .button-small { padding: 8px 9px; font-size: .66rem; gap: 5px; }
       .nav .sr-arrow { display: none; }
       .hero-actions { flex-direction: column; }
@@ -165,8 +162,7 @@
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Ambitious Lawyers home">
-        <img class="brand-mark" src="ambitious-lawyers-gavel.svg" width="42" height="42" alt="">
-        <span><span class="brand-name">Ambitious Lawyers</span><span class="brand-est">Est. 2023</span></span>
+        <img class="brand-logo" src="/ambitious-lawyers-logo.svg" width="800" height="416" alt="Ambitious Lawyers, Est. 2023">
       </a>
       <div class="nav-links">
         <a class="nav-link" href="#latest">Latest edition</a>
