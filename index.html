@@ -6,6 +6,17 @@
   <meta name="description" content="Ambitious Lawyers: a free monthly newsletter for law students and early-career legal professionals. Explore the cases, decisions and ideas shaping the law.">
   <meta name="theme-color" content="#aa3a3b">
   <title>Ambitious Lawyers — Monthly Newsletter</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ambitious Lawyers">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="The email you’d think would win the case | Ambitious Lawyers">
+  <meta property="og:description" content="December’s Case of the Month. If your boss admits that blowing the whistle was one reason you were dismissed, have you won?">
+  <meta property="og:url" content="https://ambitiouslawyers.co.uk/">
+  <meta property="og:image" content="https://ambitiouslawyers.co.uk/rice-dec-2026-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A whistle on a red envelope, its cord twisted into a question mark. The email you’d think would win the case.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://ambitiouslawyers.co.uk/">
   <link rel="icon" type="image/png" sizes="192x192" href="/ambitious-lawyers-icon.png">
   <link rel="icon" type="image/svg+xml" sizes="any" href="/ambitious-lawyers-gavel.svg">
@@ -83,8 +94,24 @@
     .edition-description { margin-top: 17px; font-size: .9rem; line-height: 1.8; color: var(--body); }
     .case-reference { padding-top: 18px; margin-top: 22px; border-top: 1px solid var(--line); font-size: .73rem; line-height: 1.7; color: var(--body); }
     .case-reference strong { display: block; margin-bottom: 3px; color: var(--ink); font-weight: 500; }
-    .edition-link { margin-top: 22px; }
-    .link-note { display: block; margin-top: 9px; font-size: .68rem; color: var(--muted); }
+    .edition-art { flex-direction: column; justify-content: center; background: #fbf0dc; }
+    .edition-cover { display: flex; flex: 1 0 auto; align-items: center; width: 100%; }
+    .edition-cover:focus-visible, .watch:focus-visible { outline-offset: -4px; }
+    .watch { display: flex; align-items: center; justify-content: center; gap: 11px; color: var(--red-dark); border-top: 1px solid #8e2c272e; padding: 15px 12px; width: 100%; font-size: .85rem; font-weight: 600; text-decoration: none; }
+    .watch:hover, .note-link:hover { text-decoration: underline; }
+    .watch span { font-size: .7rem; }
+    .edition-links, .previous { display: flex; flex-wrap: wrap; gap: 14px 21px; align-items: center; }
+    .edition-links { margin-top: 20px; }
+    .edition-links .button { padding-inline: 16px; }
+    .note-link { color: var(--red-dark); font-size: .84rem; font-weight: 600; text-decoration: none; padding: 9px 0; }
+    .previous { font-size: .78rem; color: var(--body); padding-top: 19px; }
+    .previous a { color: var(--red-dark); }
+    @media(max-width: 480px) {
+      .previous { gap: 6px 18px; }
+      .previous > span { width: 100%; }
+      .edition-links { gap: 7px 18px; }
+      .edition-links .button { padding-inline: 12px; font-size: .8rem; }
+    }
     .focus { padding-top: 82px; padding-bottom: 76px; }
     .focus-heading { text-align: center; max-width: 620px; margin: 0 auto 34px; }
     .focus-heading h2 { margin-top: 12px; font: 500 clamp(1.8rem, 3vw, 2.5rem)/1.25 var(--serif); letter-spacing: -.025em; }
@@ -195,25 +222,35 @@
       </div>
     </section>
 
-    <!-- Monthly edition: update the cover, case details and direct LinkedIn article links here. -->
+    <!-- Monthly edition: December 2026 -->
     <section class="wrap" id="latest" aria-labelledby="latest-title">
       <div class="section-heading">
         <h2 class="eyebrow" id="latest-title">The latest edition</h2>
-        <time class="edition-month" datetime="2026-11">November 2026</time>
+        <time class="edition-month" datetime="2026-12">December 2026</time>
       </div>
       <article class="edition-card" aria-labelledby="edition-title">
         <div class="edition-art">
-          <img src="case-of-the-month-2026-11.webp" alt="November 2026 Case of the Month cover for Linde v University of East London" width="1672" height="940" decoding="async">
+          <a class="edition-cover" href="rice-v-wicked-vision-whistleblowing-dismissal.html" aria-label="Read the Rice v Wicked Vision case note">
+            <img src="case-of-the-month-2026-12.webp" alt="The email you’d think would win the case. A silver whistle rests on a red envelope, its cord curled into a question mark." width="1520" height="855" decoding="async">
+          </a>
+          <a class="watch" href="rice-v-wicked-vision-whistleblowing-dismissal.html#video"><span aria-hidden="true">▶</span> Watch the case in 39 seconds</a>
         </div>
         <div class="edition-copy">
-          <p class="eyebrow">Case of the Month &nbsp; / &nbsp; England</p>
-          <h3 id="edition-title">The other signature on the placement agreement</h3>
-          <p class="edition-description">Janna Linde signed an agreement to supervise a social work student. Her appeal won her a fresh hearing on whether the next assignment would have counted as employment. We look at what a law firm should put in writing before a student accepts a placement.</p>
-          <p class="case-reference"><strong>Linde v University of East London</strong>[2026] EAT 175 &nbsp;·&nbsp; Employment Appeal Tribunal, London &nbsp;·&nbsp; <time datetime="2026-11-11">11 November 2026</time></p>
-          <a class="button edition-link" href="https://www.linkedin.com/pulse/other-signature-placement-agreement-ambitiouslawyers-cnpae" target="_blank" rel="noopener noreferrer">Read the November edition on LinkedIn <span aria-hidden="true">↗</span></a>
-          <small class="link-note"><a href="https://www.linkedin.com/pulse/case-month-october-2026-ambitious-lawyers-n9qae" target="_blank" rel="noopener noreferrer">Previous edition · October 2026</a></small>
+          <p class="eyebrow">Case of the Month &nbsp; / &nbsp; Employment law</p>
+          <h3 id="edition-title">The email you’d think would win the case</h3>
+          <p class="edition-description">Imagine your client forwards an email from her old boss. It says blowing the whistle was <em>one reason</em> she lost her job. She calls before you’ve finished reading. “So we’ve won?” What do you tell her?</p>
+          <p class="case-reference"><strong>Rice v Wicked Vision Ltd</strong>[2026] UKSC 39 &nbsp;·&nbsp; UK Supreme Court &nbsp;·&nbsp; <time datetime="2026-12-02">2 December 2026</time></p>
+          <div class="edition-links">
+            <a class="button" href="https://www.linkedin.com/pulse/email-youd-think-would-win-case-ambitiouslawyers-xi19e" target="_blank" rel="noopener noreferrer">Read December’s issue on LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="note-link" href="rice-v-wicked-vision-whistleblowing-dismissal.html">Read the case note <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </article>
+      <nav class="previous" aria-label="Previous editions">
+        <span>Previous editions</span>
+        <a href="https://www.linkedin.com/pulse/other-signature-placement-agreement-ambitiouslawyers-cnpae" target="_blank" rel="noopener noreferrer">November 2026 <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/pulse/case-month-october-2026-ambitious-lawyers-n9qae" target="_blank" rel="noopener noreferrer">October 2026 <span aria-hidden="true">↗</span></a>
+      </nav>
     </section>
     <!-- END MONTHLY UPDATE -->
 
@@ -247,7 +284,7 @@
           <h2 id="community-title">Keep the conversation going.</h2>
           <p>Join Ambitious Lawyers on LinkedIn for legal insights, career conversations and a place to share your perspective between editions.</p>
         </div>
-        <a class="button button-light" href="https://www.linkedin.com/company/ambitious-lawyers/" target="_blank" rel="noopener noreferrer">Follow on LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="button button-light" href="https://www.linkedin.com/company/ambitiouslawyers/" target="_blank" rel="noopener noreferrer">Follow on LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
