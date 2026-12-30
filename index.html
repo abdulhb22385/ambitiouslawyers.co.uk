@@ -187,6 +187,16 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; }
     }
+    .year-reel { display: grid; grid-template-columns: minmax(0, 460px) minmax(225px, 288px); gap: clamp(30px, 7vw, 96px); align-items: center; justify-content: center; margin-top: clamp(40px, 6vw, 76px); padding: clamp(26px, 4vw, 54px); background: var(--cream); border-block: 1px solid var(--line); }
+    .year-reel h2 { margin: 14px 0 18px; font: 600 clamp(2rem, 4vw, 3.3rem)/1.15 var(--serif); letter-spacing: -.035em; text-wrap: balance; }
+    .year-reel h2 em { color: var(--red); font-weight: 500; }
+    .year-reel .caption { max-width: 39ch; color: var(--body); line-height: 1.8; }
+    .year-reel video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--paper); border-radius: 5px; box-shadow: 0 8px 22px #251e1a17; }
+    @media (max-width: 700px) {
+      .year-reel { grid-template-columns: minmax(0, 1fr); text-align: center; gap: 22px; padding: 30px 16px; }
+      .year-reel video, .year-reel .caption { margin-inline: auto; }
+      .year-reel video { max-width: 300px; }
+    }
   </style>
 </head>
 <body id="top">
@@ -253,6 +263,19 @@
       </nav>
     </section>
     <!-- END MONTHLY UPDATE -->
+
+    <section class="wrap year-reel" id="five-cases-2026" aria-labelledby="year-reel-title">
+      <div>
+        <p class="eyebrow">The year in law &nbsp;·&nbsp; 60 seconds</p>
+        <h2 id="year-reel-title">Five UK cases <em>of 2026</em></h2>
+        <p class="caption">From an oat drink to three falcons in Cornwall, these are the cases that stayed with us this year. Which one would you put on every law degree?</p>
+      </div>
+      <video controls playsinline preload="none" width="720" height="1280" poster="five-cases-2026.jpg" aria-labelledby="year-reel-title">
+        <source src="five-cases-2026.mp4" type="video/mp4">
+        <track kind="captions" srclang="en" label="English" src="five-cases-2026.vtt">
+        <a href="five-cases-2026.mp4">Watch Five UK cases of 2026</a>
+      </video>
+    </section>
 
     <section class="wrap focus" aria-labelledby="focus-title">
       <div class="focus-heading">
